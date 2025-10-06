@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Page</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background: #f5f6fa;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background: #2d3436;
+            color: #fff;
+            padding: 20px 0;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+        }
+        header h1 {
+            margin: 0;
+            text-align: center;
+            font-size: 2.2rem;
+            letter-spacing: 2px;
+        }
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            padding: 0;
+            margin: 15px 0 0 0;
+        }
+        nav a {
+            color: #dfe6e9;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.2s;
+        }
+        nav a:hover {
+            color: #00b894;
+        }
+        main {
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            min-height: 80vh;
+            padding: 40px 0;
+        }
+        .product-details {
+            background: #fff;
+            border-radius: 12px;
+            box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+            padding: 32px 40px;
+            max-width: 400px;
+            width: 100%;
+            text-align: center;
+        }
+        .product-details img {
+            width: 100%;
+            max-width: 260px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+        }
+        .product-details h2 {
+            margin: 10px 0 8px 0;
+            font-size: 1.6rem;
+            color: #2d3436;
+        }
+        .product-details p {
+            color: #636e72;
+            font-size: 1rem;
+            margin: 10px 0;
+        }
+        .product-details .price {
+            font-size: 1.3rem;
+            color: #00b894;
+            font-weight: bold;
+            margin: 18px 0;
+        }
+        .product-details button {
+            background: linear-gradient(90deg, #00b894 0%, #0984e3 100%);
+            color: #fff;
+            border: none;
+            border-radius: 6px;
+            padding: 12px 32px;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background 0.2s;
+            margin-top: 10px;
+        }
+        .product-details button:hover {
+            background: linear-gradient(90deg, #0984e3 0%, #00b894 100%);
+        }
+        footer {
+            background: #2d3436;
+            color: #b2bec3;
+            text-align: center;
+            padding: 18px 0;
+            font-size: 1rem;
+            margin-top: 40px;
+        }
+        @media (max-width: 600px) {
+            .product-details {
+                padding: 18px 8px;
+            }
+            main {
+                padding: 20px 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>My E-Commerce Shop</h1>
+        <nav>
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="checkout.html">Checkout</a></li>
+                <li><a href="sign-in.html">Sign In</a></li>
+                <li><a href="sign-up.html">Sign Up</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="product-details">
+            <img src="product-image.jpg" alt="Product Image" />
+            <h2>Stylish Headphones</h2>
+            <p>Experience high-quality sound with our stylish headphones. Features include noise cancellation, wireless connectivity, and up to 20 hours of battery life.</p>
+            <p class="price">Price: $59.99</p>
+            <button>Add to Cart</button>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2024 My E-Commerce Shop. All rights reserved.</p>
+    </footer>
+</body>
+</html>
